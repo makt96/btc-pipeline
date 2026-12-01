@@ -29,6 +29,9 @@ models:
 
     # Shared column definitions
     columns:
+      # Identifies which dbt execution produced each row.
+      - name: invocation_id
+        data_type: string
       - name: output_address
         data_type: string
         data_tests:
