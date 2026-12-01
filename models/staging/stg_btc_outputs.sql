@@ -233,6 +233,10 @@ WITH flattened_outputs AS (
 -- The final table contains one row per Bitcoin transaction output.
 
 SELECT
+
+    -- Unique ID of the dbt execution that created these rows.
+    '{{ invocation_id }}' AS INVOCATION_ID,
+
     TRANSACTION_HASH,
     BLOCK_TIMESTAMP,
     IS_COINBASE,

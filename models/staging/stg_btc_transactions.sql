@@ -54,7 +54,12 @@
 -- SELECT SOURCE DATA
 -- ============================================================
 
-SELECT *
+SELECT
+
+    -- Unique ID of the dbt execution that processed these rows.
+    '{{ invocation_id }}' AS INVOCATION_ID,
+
+    *
 
 -- SELECT *:
 --     Selects every column from the source table.

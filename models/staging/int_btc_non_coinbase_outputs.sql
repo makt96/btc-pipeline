@@ -58,6 +58,7 @@
 --     in this model.
 
 SELECT *
+--SELECT 1 // to check intentional failure
 
 FROM {{ ref('stg_btc_outputs') }}
 

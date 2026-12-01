@@ -60,6 +60,9 @@ WITH whales AS (
 
 SELECT
 
+    -- Unique ID of the dbt execution that created this row.
+    '{{ invocation_id }}' AS INVOCATION_ID,
+
     -- Bitcoin wallet address.
     w.OUTPUT_ADDRESS,
 
