@@ -27,4 +27,4 @@ SELECT
     '{{ target.user }}' AS TARGET_USER,
 
     -- Installed dbt version.
-    '{{ dbt_version }}' AS DBT_VERSION;
+    '{{ dbt_version }}' AS DBT_VERSION
